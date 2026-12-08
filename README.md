@@ -12,7 +12,7 @@ Desarrollo de un sistema inteligente multiparamétrico para el reconocimiento de
 
 ## Authors and acknowledgment
 
-Aura Polo, Elmer León, Mariana Pino-Melgarejo and Julie Viloria-Porto.
+Aura Polo, Elmer León-Becerra, Mariana Pino and Julie Viloria-Porto.
 
 Ronald Ruiz for his assistance during the data collection process, and Sergio Miranda for his dedication to data processing and cleaning.
 
@@ -225,4 +225,4 @@ This research was funded by the SISTEMA GENERAL DE REGALÍAS - SGR and the MINIS
 
 ## Support
 
-Correspondence: Aura Polo (apolol@unimagdalena.edu.co); Elmer León (elmerleondb@unimagdalena.edu.co); Julie Viloria-Porto (julieviloriapp@unimagdalena.edu.co)
+Correspondence: Aura Polo (apolol@unimagdalena.edu.co); Elmer León-Becerra (elmerleondb@unimagdalena.edu.co); Julie Viloria-Porto (julieviloriapp@unimagdalena.edu.co)
