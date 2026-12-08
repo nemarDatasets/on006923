@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Dataset of Electroencephalograms of Juvenile Offenders",
-  "description": "Resting-state EEG recordings from 140 Colombian young people: 74 juvenile offenders and 66 non-offender controls. Data were acquired with a 128-channel Biosemi ActiveTwo system. The dataset provides epoched and preprocessed EEG, along with spectral band-power features (delta, theta, alpha, beta) for eyes-open and eyes-closed epochs. It is intended to support the study of neurocognition in juvenile delinquency.",
-  "methods_description": "Resting-state EEG was recorded with a 128-channel Biosemi ActiveTwo system at 2048 Hz, with additional EOG and ECG channels. The paradigm alternated eyes closed and open. Preprocessing in EEGLAB/MATLAB included downsampling to 128 Hz, average re-referencing, 1-40 Hz FIR bandpass filtering, bad channel rejection, ASR, and ICA with ICLabel. Features were computed from Welch PSD in four frequency bands.",
+  "description": "Resting-state EEG recordings from 140 Colombian participants, comprising 74 juvenile offenders and 66 juvenile non-offender controls, collected with a 128-channel Biosemi ActiveTwo system. The dataset provides epoched and preprocessed EEG along with band-wise spectral features (mean power, RMS of PSD, standard deviation, minimum power, maximum power, skewness and kurtosis) across delta, theta, alpha and beta bands. It is intended as a resource for studying neurocognition in juvenile delinquency.",
+  "methods_description": "Resting-state EEG was recorded with a 128-channel Biosemi ActiveTwo system at 2048 Hz, with EOG and ECG channels, during alternating eyes-closed and eyes-open periods. Preprocessing in EEGLAB/MATLAB included downsampling to 128 Hz, average re-referencing, 1-40 Hz FIR bandpass filtering, bad channel rejection, ASR, and ICA with ICLabel. Band-wise features were then computed from Welch power spectral density estimates.",
   "license": "CC0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,30 +28,31 @@
       "term": "neurocognition"
     },
     {
+      "term": "spectral features"
+    },
+    {
+      "term": "juvenile offenders"
+    },
+    {
+      "term": "Biosemi"
+    },
+    {
       "term": "power spectral density"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "eyes open and eyes closed"
     },
     {
-      "term": "Juvenile Delinquency",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007600"
+      "term": "Colombia"
+    },
+    {
+      "term": "ICLabel"
+    },
+    {
+      "term": "artifact subspace reconstruction"
     }
   ],
   "related_identifiers": [
-    {
-      "identifier": "10.18112/openneuro.ds006923.v1.0.1",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
-    },
-    {
-      "identifier": "10.18112/openneuro.ds006923.v1.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
     {
       "identifier": "https://github.com/nemarDatasets/on006923",
       "identifier_type": "URL",
@@ -61,6 +62,11 @@
       "identifier": "https://nemar.org/dataset/on006923",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds006923.v1.0.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -92,5 +98,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "356fb047f229d0d609e423c4dec9ceafe85aefc6164d8f9794af9e1e525d06d3"
+  "source_hash": "7d41b3dad995824999bf7371296ebed5a8ce8555747d2fec91c5e55cfacf1d1e"
 }
